@@ -18,8 +18,8 @@ authors:
   - Seung Yul Lee
   - Jae W. Lee
 
-# links:
-#   Paper: https://arxiv.org/abs/2508.06041
+links:
+  Paper: https://arxiv.org/abs/2612.36316
 #   Code: https://github.com/luost26/academic-homepage
 #   Unsplash: https://unsplash.com/photos/sliced-in-half-pineapple--_PLJZmHZzk
 ---
